@@ -93,7 +93,7 @@ function Header({ view, itemCount, onNavigate }: { view: View; itemCount: number
       <button className="wordmark" onClick={() => onNavigate('catalogue')} aria-label="Go to Elsewhere catalogue">
         <span>ELSEWHERE</span><b>®</b>
       </button>
-      <div className="header-center"><span className="live-dot" /> DIRECT FROM THE SOLAR SYSTEM / 04:17 IST</div>
+      <div className="header-center"><span className="live-dot" /> DIRECT FROM THE SOLAR SYSTEM</div>
       <nav className="header-actions" aria-label="Primary navigation">
         <button className={view === 'catalogue' ? 'is-active' : ''} onClick={() => onNavigate('catalogue')}>Explore</button>
         <button className={view === 'coupons' ? 'is-active' : ''} onClick={() => onNavigate('coupons')}>Offers</button>
